@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "gorules.fullname" . }}-rules
+data:
+  rules.json: |
+{{ .Values.rules | nindent 4 }}
